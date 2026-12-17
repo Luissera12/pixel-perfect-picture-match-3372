@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- This repository holds a standalone frontend reconstruction of the DashGerencial funnel; keep demo data and commercial rules in `src/lib/funnel*.ts` and UI under `src/components/funnel/`, because the original Wasp backend contracts are not present and must not be invented.
